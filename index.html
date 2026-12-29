@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Муся Кликер — Скачать игру</title>
+    <title>Муся Кликер — Скачать или играть онлайн</title>
     <style>
         body {
             margin: 0;
@@ -37,19 +37,29 @@
             line-height: 1.5;
             margin: 0 0 24px;
         }
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
         .btn {
-            display: inline-block;
-            background: #2ea44f;
+            display: block;
             color: #ffffff;
             text-decoration: none;
             font-size: 18px;
             font-weight: bold;
-            padding: 14px 32px;
+            padding: 14px 24px;
             border-radius: 10px;
-            transition: background 0.2s;
+            transition: opacity 0.2s;
         }
         .btn:hover {
-            background: #2c974b;
+            opacity: 0.9;
+        }
+        .btn-download {
+            background: #2ea44f;
+        }
+        .btn-play {
+            background: #3b82f6;
         }
         .notice {
             margin-top: 22px;
@@ -65,6 +75,54 @@
         .notice b {
             color: #ffb703;
         }
+        .steps {
+            margin-top: 16px;
+            text-align: left;
+            background: #252525;
+            padding: 16px 20px;
+            border-radius: 10px;
+            font-size: 14px;
+            color: #bbbbbb;
+        }
+        .steps b {
+            color: #ffffff;
+        }
+        .steps ol {
+            margin: 8px 0 0;
+            padding-left: 20px;
+        }
+        .steps li {
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>🐾 Муся Кликер</h1>
+        <p>Скачайте версию для Windows или запустите игру прямо в браузере (подходит для Linux, Mac и телефонов).</p>
+        
+        <div class="buttons">
+            <a class="btn btn-download" href="https://github.com">⬇ Скачать для Windows</a>
+            <a class="btn btn-play" href="game/">🎮 Играть онлайн (Linux / Браузер)</a>
+        </div>
+
+        <div class="notice">
+            <b>⚠️ Важно при первом запуске на Windows:</b><br>
+            В самом начале запускается окно подготовки — <b>это НЕ вирус, просто подгружается картинка</b> и ресурсы игры. Если Windows выдаст предупреждение (так бывает со всеми инди-играми на .bat/.exe), нажмите «Подробнее» → «Выполнить в любом случае».
+        </div>
+
+        <div class="steps">
+            <b>Как запустить на Windows:</b>
+            <ol>
+                <li>Нажмите зелёную кнопку выше (GitHub автоматически скачает папку с игрой).</li>
+                <li>Извлеките скачанные файлы в любую удобную папку.</li>
+                <li>Запустите <b>musya_3__.bat</b> (не удаляйте папку <b>Musya</b> рядом с ним).</li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>
+
         .steps {
             margin-top: 16px;
             text-align: left;
